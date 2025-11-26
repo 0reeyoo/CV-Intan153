@@ -1,0 +1,80 @@
+{
+  "profile": {
+    "name": "INTAN FAJAR SRININGSIH",
+    "studentId": "2103010023",
+    "title": "Fullstack Web Developer | React & Django Enthusiast",
+    "department": "Teknik Informatika",
+    "year": "2021",
+    "location": "Surakarta, Jawa Tengah",
+    "views": 127,
+    "bio": "Mahasiswa UMS berminat pada pengembangan web fullstack. Menyukai pembuatan API, antarmuka interaktif, dan optimisasi performa aplikasi.",
+    "photo": "/profile.jpg"
+  },
+
+  "skills": [
+    {
+      "name": "ReactJS",
+      "experience": "2 years experience",
+      "levelText": "Advanced",
+      "percent": 85,
+      "category": "Main",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+    },
+    {
+      "name": "Django",
+      "experience": "1 year experience",
+      "levelText": "Intermediate",
+      "percent": 80,
+      "category": "Main",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+    },
+    {
+      "name": "JavaScript",
+      "experience": "2 years experience",
+      "levelText": "Advanced",
+      "percent": 90,
+      "category": "Main",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+    },
+    {
+      "name": "HTML",
+      "experience": "2 years experience",
+      "levelText": "Advanced",
+      "percent": 95,
+      "category": "Main",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+    },
+    {
+      "name": "Web Development",
+      "experience": "2 years experience",
+      "levelText": "Advanced",
+      "percent": 96,
+      "category": "Main",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg"
+    },
+    {
+      "name": "Algoritma & Struktur Data",
+      "experience": "1.5 years experience",
+      "levelText": "Intermediate",
+      "percent": 92,
+      "category": "Core",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+    },
+    {
+      "name": "Pemrograman Back-End",
+      "experience": "1.5 years experience",
+      "levelText": "Intermediate",
+      "percent": 98,
+      "category": "Main",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+    },
+    {
+      "name": "Database Management",
+      "experience": "1 year experience",
+      "levelText": "Intermediate",
+      "percent": 89,
+      "category": "Core",
+      "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+    }
+  ]
+}
